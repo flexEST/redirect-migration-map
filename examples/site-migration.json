@@ -1,0 +1,15 @@
+{
+  "max_hops": 1,
+  "live_paths": ["/kb/install", "/kb/account", "/help"],
+  "redirects": [
+    {"from": "/docs/getting-started", "to": "/support/setup", "status": 301},
+    {"from": "/support/setup", "to": "/kb/install", "status": 301},
+    {"from": "/sign-in-help", "to": "/support/account", "status": 302},
+    {"from": "/support/account", "to": "/kb/account", "status": 301},
+    {"from": "/guides/print", "to": "/kb/printer-setup", "status": 308},
+    {"from": "/support/contact", "to": "/contact-old", "status": 308},
+    {"from": "/contact-old", "to": "/support/contact", "status": 308},
+    {"from": "/contact", "to": "/support/contact", "status": 308},
+    {"from": "/help-old", "to": "/help", "status": 308}
+  ]
+}
